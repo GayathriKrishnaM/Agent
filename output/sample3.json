@@ -1,0 +1,27 @@
+{
+    "extractedFields": {
+        "policy_number": null,
+        "policyholder_name": "Emily Watson",
+        "effective_dates": "02/01/2026 - 01/31/2027",
+        "incident_date": "04/18/2026",
+        "incident_time": null,
+        "incident_location": "Austin, Texas",
+        "incident_description": "Vehicle hit while parked overnight.",
+        "claimant": "Emily Watson",
+        "third_parties": null,
+        "contact_details": "emily@email.com",
+        "asset_type": "SUV",
+        "asset_id": "VINMANUAL123",
+        "estimated_damage": null,
+        "claim_type": "vehicle",
+        "attachments": "Photos",
+        "initial_estimate": null
+    },
+    "missingFields": [
+        "policy_number",
+        "estimated_damage",
+        "initial_estimate"
+    ],
+    "recommendedRoute": "Manual Review",
+    "reasoning": "Mandatory fields are missing."
+}

@@ -1,0 +1,23 @@
+{
+    "extractedFields": {
+        "policy_number": "POL-INV-88321",
+        "policyholder_name": "Michael Reed",
+        "effective_dates": "03/01/2026 - 02/28/2027",
+        "incident_date": "05/08/2026",
+        "incident_time": "11:45 PM",
+        "incident_location": "Miami, Florida",
+        "incident_description": "Claim appears inconsistent and possibly staged according to witness statements.",
+        "claimant": "Michael Reed",
+        "third_parties": "Unknown",
+        "contact_details": "michael.reed@email.com",
+        "asset_type": "Sports Car",
+        "asset_id": "VININVEST998",
+        "estimated_damage": 14000.0,
+        "claim_type": "vehicle",
+        "attachments": "Witness Statements",
+        "initial_estimate": 14000.0
+    },
+    "missingFields": [],
+    "recommendedRoute": "Investigation Flag",
+    "reasoning": "Suspicious keywords detected."
+}

@@ -1,0 +1,88 @@
+2026-05-13 16:10:56,123 | INFO | Run started for 5 PDF file(s).
+2026-05-13 16:10:56,198 | INFO | Processed successfully: sample1.pdf
+2026-05-13 16:10:56,263 | INFO | Processed successfully: sample2.pdf
+2026-05-13 16:10:56,348 | INFO | Processed successfully: sample3.pdf
+2026-05-13 16:10:56,432 | INFO | Processed successfully: sample4.pdf
+2026-05-13 16:10:56,517 | INFO | Processed successfully: sample5.pdf
+2026-05-13 16:10:56,517 | INFO | Run finished2026-05-13 16:19:10,777 | INFO | Run started for 6 PDF file(s).
+2026-05-13 16:19:10,778 | ERROR | Failed to process error_corrupted.pdf: Could not read PDF: C:\Users\gayat\OneDrive\Desktop\Agent\samples\error_corrupted.pdf
+Traceback (most recent call last):
+  File "C:\Users\gayat\OneDrive\Desktop\Agent\venv\Lib\site-packages\pdfplumber\pdf.py", line 50, in __init__
+    self.doc = PDFDocument(PDFParser(stream), password=password or "")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gayat\OneDrive\Desktop\Agent\venv\Lib\site-packages\pdfminer\pdfdocument.py", line 741, in __init__
+    raise PDFSyntaxError("No /Root object! - Is this really a PDF?")
+pdfminer.pdfparser.PDFSyntaxError: No /Root object! - Is this really a PDF?
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\gayat\OneDrive\Desktop\Agent\app\parser.py", line 11, in extract_text_from_pdf
+    with pdfplumber.open(pdf_path) as pdf:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gayat\OneDrive\Desktop\Agent\venv\Lib\site-packages\pdfplumber\pdf.py", line 107, in open
+    return cls(
+           ^^^^
+  File "C:\Users\gayat\OneDrive\Desktop\Agent\venv\Lib\site-packages\pdfplumber\pdf.py", line 52, in __init__
+    raise PdfminerException(e)
+pdfplumber.utils.exceptions.PdfminerException: No /Root object! - Is this really a PDF?
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\gayat\OneDrive\Desktop\Agent\app\main.py", line 121, in run
+    result = process_file(pdf_path)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gayat\OneDrive\Desktop\Agent\app\main.py", line 67, in process_file
+    text = extract_text_from_pdf(str(pdf_path))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gayat\OneDrive\Desktop\Agent\app\parser.py", line 18, in extract_text_from_pdf
+    raise RuntimeError(
+RuntimeError: Could not read PDF: C:\Users\gayat\OneDrive\Desktop\Agent\samples\error_corrupted.pdf
+2026-05-13 16:19:10,822 | INFO | Processed successfully: sample1.pdf
+2026-05-13 16:19:10,857 | INFO | Processed successfully: sample2.pdf
+2026-05-13 16:19:10,886 | INFO | Processed successfully: sample3.pdf
+2026-05-13 16:19:10,922 | INFO | Processed successfully: sample4.pdf
+2026-05-13 16:19:10,956 | INFO | Processed successfully: sample5.pdf
+2026-05-13 16:19:10,957 | INFO | Run finished.
+2026-05-13 16:20:44,422 | INFO | Run started for 6 PDF file(s).
+2026-05-13 16:20:44,424 | ERROR | Failed to process error.pdf: Could not read PDF: C:\Users\gayat\OneDrive\Desktop\Agent\samples\error.pdf
+Traceback (most recent call last):
+  File "C:\Users\gayat\OneDrive\Desktop\Agent\venv\Lib\site-packages\pdfplumber\pdf.py", line 50, in __init__
+    self.doc = PDFDocument(PDFParser(stream), password=password or "")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gayat\OneDrive\Desktop\Agent\venv\Lib\site-packages\pdfminer\pdfdocument.py", line 741, in __init__
+    raise PDFSyntaxError("No /Root object! - Is this really a PDF?")
+pdfminer.pdfparser.PDFSyntaxError: No /Root object! - Is this really a PDF?
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\gayat\OneDrive\Desktop\Agent\app\parser.py", line 11, in extract_text_from_pdf
+    with pdfplumber.open(pdf_path) as pdf:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gayat\OneDrive\Desktop\Agent\venv\Lib\site-packages\pdfplumber\pdf.py", line 107, in open
+    return cls(
+           ^^^^
+  File "C:\Users\gayat\OneDrive\Desktop\Agent\venv\Lib\site-packages\pdfplumber\pdf.py", line 52, in __init__
+    raise PdfminerException(e)
+pdfplumber.utils.exceptions.PdfminerException: No /Root object! - Is this really a PDF?
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\gayat\OneDrive\Desktop\Agent\app\main.py", line 121, in run
+    result = process_file(pdf_path)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gayat\OneDrive\Desktop\Agent\app\main.py", line 67, in process_file
+    text = extract_text_from_pdf(str(pdf_path))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gayat\OneDrive\Desktop\Agent\app\parser.py", line 18, in extract_text_from_pdf
+    raise RuntimeError(
+RuntimeError: Could not read PDF: C:\Users\gayat\OneDrive\Desktop\Agent\samples\error.pdf
+2026-05-13 16:20:44,472 | INFO | Processed successfully: sample1.pdf
+2026-05-13 16:20:44,518 | INFO | Processed successfully: sample2.pdf
+2026-05-13 16:20:44,559 | INFO | Processed successfully: sample3.pdf
+2026-05-13 16:20:44,596 | INFO | Processed successfully: sample4.pdf
+2026-05-13 16:20:44,641 | INFO | Processed successfully: sample5.pdf
+2026-05-13 16:20:44,642 | INFO | Run finished.

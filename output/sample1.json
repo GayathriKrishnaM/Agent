@@ -1,0 +1,23 @@
+{
+    "extractedFields": {
+        "policy_number": "POL-FT-10231",
+        "policyholder_name": "John Carter",
+        "effective_dates": "01/01/2026 - 12/31/2026",
+        "incident_date": "05/02/2026",
+        "incident_time": "10:30 AM",
+        "incident_location": "Dallas, Texas",
+        "incident_description": "Minor rear-end collision in traffic. No injuries reported.",
+        "claimant": "John Carter",
+        "third_parties": "Sarah Mills",
+        "contact_details": "john.carter@email.com | +1 555-0101",
+        "asset_type": "Sedan",
+        "asset_id": "VIN123FASTTRACK",
+        "estimated_damage": 8500.0,
+        "claim_type": "vehicle",
+        "attachments": "Photos, Police Report",
+        "initial_estimate": 8500.0
+    },
+    "missingFields": [],
+    "recommendedRoute": "Fast-track",
+    "reasoning": "Estimated damage below threshold."
+}

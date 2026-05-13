@@ -1,0 +1,23 @@
+{
+    "extractedFields": {
+        "policy_number": "POL-STD-99001",
+        "policyholder_name": "Robert King",
+        "effective_dates": "01/01/2026 - 12/31/2026",
+        "incident_date": "05/11/2026",
+        "incident_time": "02:15 PM",
+        "incident_location": "Seattle, Washington",
+        "incident_description": "Vehicle collided with highway divider during heavy rain.",
+        "claimant": "Robert King",
+        "third_parties": "None",
+        "contact_details": "robert.king@email.com",
+        "asset_type": "SUV",
+        "asset_id": "VINSTANDARD990",
+        "estimated_damage": 48000.0,
+        "claim_type": "vehicle",
+        "attachments": "Photos, Repair Estimate",
+        "initial_estimate": 48000.0
+    },
+    "missingFields": [],
+    "recommendedRoute": "Standard Processing",
+    "reasoning": "No special routing conditions met."
+}

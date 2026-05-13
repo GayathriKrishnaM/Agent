@@ -1,0 +1,23 @@
+{
+    "extractedFields": {
+        "policy_number": "POL-INJ-45001",
+        "policyholder_name": "Sophia Turner",
+        "effective_dates": "01/15/2026 - 01/14/2027",
+        "incident_date": "05/10/2026",
+        "incident_time": "06:20 PM",
+        "incident_location": "Chicago, Illinois",
+        "incident_description": "Multi-vehicle accident with reported neck injury to claimant.",
+        "claimant": "Sophia Turner",
+        "third_parties": "David Lee",
+        "contact_details": "sophia.turner@email.com",
+        "asset_type": "Hatchback",
+        "asset_id": "VININJURY450",
+        "estimated_damage": 22000.0,
+        "claim_type": "injury",
+        "attachments": "Medical Report, Photos",
+        "initial_estimate": 22000.0
+    },
+    "missingFields": [],
+    "recommendedRoute": "Specialist Queue",
+    "reasoning": "Injury claim requires specialist handling."
+}
